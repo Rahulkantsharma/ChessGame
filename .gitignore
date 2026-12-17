@@ -1,0 +1,17 @@
+# Build output
+target/
+*.jar
+*.war
+*.ear
+
+# Local H2 database files
+data/
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Logs
+*.log
