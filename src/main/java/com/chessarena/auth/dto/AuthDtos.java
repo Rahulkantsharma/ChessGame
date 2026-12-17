@@ -4,6 +4,7 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
 /**
+ * this is a dto
  * Request/response payloads for the auth endpoints, grouped as nested records to keep
  * the small DTOs together. Bean-Validation annotations enforce basic input rules before
  * the controller runs.
