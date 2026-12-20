@@ -9,7 +9,7 @@
 		<relativePath/>
 	</parent>
 	<groupId>com.chessarena</groupId>
-	<artifactId>chess-arena</artifactId>
+	<artifactId>chessgame</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>chess-arena</name>
 	<description>Multiplayer Chess Game with WebSocket, JWT Auth and Redis</description>

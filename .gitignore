@@ -4,7 +4,7 @@ target/
 *.war
 *.ear
 
-# Local H2 database files
+
 data/
 
 # IDE & OS files

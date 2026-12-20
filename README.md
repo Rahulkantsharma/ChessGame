@@ -69,8 +69,8 @@ docker run -d -p 6379:6379 redis:7-alpine
 ## Architecture & Project Layout
 
 ```text
-src/main/java/com/chessarena/
-├── ChessArenaApplication.java
+src/main/java/com/chessgame/
+├── ChessGameApplication.java
 ├── auth/          # AuthController, JwtService, JwtAuthFilter, AuthDtos
 ├── config/        # SecurityConfig (stateless JWT), WebSocketConfig (STOMP + JWT interceptor)
 ├── engine/        # Pure-Java chess engine (zero Spring dependencies)
@@ -143,3 +143,4 @@ Detailed design notes are available in [`docs/`](docs/):
 - [08-frontend.md](docs/08-frontend.md) — UI & board interaction
 - [09-oop-principles.md](docs/09-oop-principles.md) — OOP & SOLID mapping
 - [10-setup-and-run.md](docs/10-setup-and-run.md) — Local setup & verification
+# ChessGame
