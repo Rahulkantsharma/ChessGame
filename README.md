@@ -133,7 +133,7 @@ Key settings in [src/main/resources/application.properties](src/main/resources/a
 ## Further Documentation
 
 Detailed design notes are available in [`docs/`](docs/):
-- [00-architecture.md](docs/00-architecture.md) — System overview & design decisions
+- [01-architecture.md](docs/00-architecture.md) — System overview & design decisions
 - [02-chess-engine.md](docs/02-chess-engine.md) — Chess engine design & rules
 - [03-authentication.md](docs/03-authentication.md) — JWT & Spring Security flow
 - [04-persistence.md](docs/04-persistence.md) — Entities, repositories & scoring
